@@ -1,7 +1,4 @@
-# 작성 중
-
 ## Get Stock Price Data
-
 
 한국투자증권 트레이딩 서비스 Open API와 Airflow를 이용하여 주가 데이터를 가져 옵니다.
 
@@ -55,5 +52,17 @@ KIS Developers 서비스 신청을 위해서는 2가지 사전 준비물이 필�
 About Grafana
 - Grafana 를 이용하는 이유 : 2023-09 기준, Open Source 대시보드 중에서 Candle 을 제공하는 것은 Grafana 밖에 없는 것으로 조사 되었습니다.
 
+### 5. 기타 사항 - Don't forget
 
-### 5. 작성 중
+![image](https://github.com/timetobye/Get-Stock-Price-Data/blob/main/img/we_don't_know_inflation.png)
+
+key
+- 10y-2y : 2y - stable or show modest increases, 10y - sharp rise
+- now : 10y - 2y < 0, future : 10y - 2y >=0, 
+- multiple : Go up? or Go Down? Is BigTech's and S&P500 multiple reasonable?
+- Earnings : Go up? or Go Down? AI -> time -> Earnings up?
+- expected return : S&P500 vs 10y -> 1/PE vs 10y
+- Risk, Risk, Risk - Manage my risk
+- High dividend stocks like banks, Oil, or....? commodity ETF?
+- Books : Big Debt Crises - Ray Dalio
+- Which companies are making money?
