@@ -52,17 +52,7 @@ KIS Developers 서비스 신청을 위해서는 2가지 사전 준비물이 필�
 About Grafana
 - Grafana 를 이용하는 이유 : 2023-09 기준, Open Source 대시보드 중에서 Candle 을 제공하는 것은 Grafana 밖에 없는 것으로 조사 되었습니다.
 
-### 5. 기타 사항 - Don't forget
-
-![image](https://github.com/timetobye/Get-Stock-Price-Data/blob/main/img/we_don't_know_inflation.png)
-
-key
-- 10y-2y : 2y - stable or show modest increases, 10y - sharp rise
-- now : 10y - 2y < 0, future : 10y - 2y >=0, 
-- multiple : Go up? or Go Down? Is BigTech's and S&P500 multiple reasonable?
-- Earnings : Go up? or Go Down? AI -> time -> Earnings up?
-- expected return : S&P500 vs 10y -> 1/PE vs 10y
-- Risk, Risk, Risk - Manage my risk
-- High dividend stocks like banks, Oil, or....? commodity ETF?
-- Books : Big Debt Crises - Ray Dalio
-- Which companies are making money?
+### 5. 기타
+증권사에서 제공하는 마스터 파일이 부정확한 부분이 있어서, 사용을 할 때 데이터 조회를 꼼꼼하게 해야 합니다.
+- 2023-11-01 기준, 해외 주식 데이터는 티커 변경이 있는 경우 데이터의 연속성을 보장하지 않습니다. 또한 일부 종목의 경우 데이터가 일정 기간만 조회가 되는 이슈가 있습니다.
+- 해외 시장의 경우 거래 가능한 일자 조회 기능을 제공하는 API를 제공하고 있지 않아서, 별도의 방법을 사용해야 합니다.
